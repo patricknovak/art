@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "heffel",
+    "name": "Heffel Fine Art Auction House",
+    "city": "Vancouver",
+    "province": "British Columbia",
+    "country": "Canada",
+    "website": "https://www.heffel.com",
+    "description": "Founded in 1978, Heffel is the most successful art auction house in Canada. Headquartered in Vancouver with offices in Toronto, Ottawa, Montreal, and Calgary, Heffel specializes in Canadian, Impressionist, Modern, and Contemporary art. The house holds the record for the highest price ever achieved for a Canadian artwork at auction."
+  },
+  {
+    "slug": "waddingtons",
+    "name": "Waddington's Auctioneers",
+    "city": "Toronto",
+    "province": "Ontario",
+    "country": "Canada",
+    "website": "https://www.waddingtons.ca",
+    "description": "With over 170 years of experience, Waddington's is the most diverse auction and appraisal company in Canada. Based in Toronto with locations in Vancouver and Collingwood, they conduct regular auctions of Canadian and international art, decorative arts, jewelry, and more."
+  },
+  {
+    "slug": "cowley-abbott",
+    "name": "Cowley Abbott Fine Art",
+    "city": "Toronto",
+    "province": "Ontario",
+    "country": "Canada",
+    "website": "https://cowleyabbott.ca",
+    "description": "Founded in 2013 as Consignor Canadian Fine Art, rebranded in 2019, Cowley Abbott is a Toronto-based auction house specializing in Canadian historical, post-war, and contemporary artwork. Led by Rob Cowley and Lydia Abbott, who bring decades of combined experience in the Canadian art auction field."
+  },
+  {
+    "slug": "maynards",
+    "name": "Maynards Fine Art & Antiques",
+    "city": "Richmond",
+    "province": "British Columbia",
+    "country": "Canada",
+    "website": "https://www.maynards.com",
+    "description": "One of Western Canada's leading auction houses, Maynards Fine Art & Antiques conducts regular sales of Canadian and international fine art, antiques, and collectibles from their location in Richmond, British Columbia."
+  },
+  {
+    "slug": "hodgins",
+    "name": "Hodgins Art Auctions",
+    "city": "Calgary",
+    "province": "Alberta",
+    "country": "Canada",
+    "website": "https://www.hodginsauction.com",
+    "description": "Based in Calgary, Alberta, Hodgins Art Auctions is a respected Western Canadian auction house specializing in Canadian art. Known for strong results with Western and Northern Canadian artists, including Ted Harrison, the house regularly offers works by established and emerging Canadian artists."
+  },
+  {
+    "slug": "sothebys",
+    "name": "Sotheby's",
+    "city": "New York",
+    "province": null,
+    "country": "United States",
+    "website": "https://www.sothebys.com",
+    "description": "Founded in 1744, Sotheby's is one of the world's largest and most prestigious auction houses. With salesrooms in New York, London, Hong Kong, and beyond, Sotheby's handles the full spectrum of fine and decorative arts, jewelry, wine, and collectibles at the highest international level."
+  }
+]

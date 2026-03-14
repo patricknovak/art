@@ -1,0 +1,48 @@
+{
+  "slug": "ted-harrison",
+  "name": "Ted Harrison",
+  "birthYear": 1926,
+  "deathYear": 2015,
+  "nationality": "Canadian (born England)",
+  "biography": "Ted Harrison was born in 1926 in Wingate, County Durham, England. He showed an early aptitude for art and went on to study at the West Hartlepool School of Art, later earning a teaching certificate from the University of Durham. After serving in the British Army during World War II, including postings in Africa and India, Harrison began a career as an art teacher. His restless spirit led him to teach in England, New Zealand, and Alberta before he and his family settled in Whitehorse, Yukon, in 1968. It was in the vast, remote landscapes of Canada's North that Harrison discovered the subject matter and palette that would define his artistic legacy.\n\nHarrison became renowned for his vivid, joyful depictions of Yukon landscapes rendered in bold, non-naturalistic colours. His signature style featured sweeping, rhythmic lines and brilliantly hued skies of pink, purple, orange, and turquoise set against rolling mountains, small northern villages, dog teams, and the aurora borealis. Drawing on elements of Post-Impressionism, Folk Art, and Naive Art, he developed a wholly original visual language that captured the spirit and atmosphere of the North rather than its literal appearance. His work resonated deeply with audiences across Canada and internationally, making him one of the most beloved and widely recognized Canadian artists of the twentieth century.\n\nBeyond painting, Harrison made significant contributions as a children's book illustrator. His illustrated book *Children of the Yukon* (1977) became a Canadian classic and was followed by other titles including *A Northern Alphabet* and *O Canada*. He also undertook major public commissions, including stained glass windows for the Old Log Church in Whitehorse and a monumental walk-through painting for the Yukon Pavilion at Expo 86 in Vancouver. His achievements were recognized with numerous honours: he was appointed a Member of the Order of Canada in 1987, elected to the Royal Canadian Academy of Arts, and received the Commissioner's Award for contributions to Yukon public life.\n\nIn 1993, Harrison moved from Whitehorse to Victoria, British Columbia, where he continued to paint prolifically. His later works maintained the same exuberant colour and optimistic vision that had characterized his career. Ted Harrison died on January 16, 2015, in Victoria at the age of 88, leaving behind a vast body of work that remains a touchstone of Canadian art. His paintings are held in numerous public and private collections, and his legacy endures through the Ted Harrison Artist Retreat in Carcross, Yukon, and the continued popularity of his illustrated books.",
+  "styles": ["Post-Impressionism", "Folk Art", "Landscape", "Naive Art"],
+  "mediums": ["Acrylic on canvas", "Oil on canvas", "Acrylic on board", "Silk screen print", "Lithograph"],
+  "notableWorks": [
+    {
+      "title": "Children of the Yukon",
+      "year": 1977,
+      "medium": "Acrylic on canvas (and illustrated book)",
+      "significance": "Harrison's first and most celebrated illustrated children's book, which introduced his vibrant Yukon imagery to a national audience and became a Canadian literary classic."
+    },
+    {
+      "title": "The Land of Pure Delight",
+      "year": 1985,
+      "medium": "Acrylic on canvas",
+      "significance": "A quintessential Harrison landscape that set his auction record when it sold for $85,000 CAD at Hodgins Art Auctions in 2022, more than doubling its high estimate."
+    },
+    {
+      "title": "Yukon Pavilion Mural (Expo 86)",
+      "year": 1986,
+      "medium": "Acrylic on panel",
+      "significance": "A monumental walk-through painting created for the Yukon Pavilion at Expo 86 in Vancouver, showcasing Harrison's vision of the North on an architectural scale."
+    },
+    {
+      "title": "Arctic Spring",
+      "year": 1990,
+      "medium": "Acrylic on canvas",
+      "significance": "A large-scale work exemplifying Harrison's mature style, featuring his characteristic flowing lines and luminous colour depicting the arrival of spring in the Yukon."
+    },
+    {
+      "title": "Northern Lights over Whitehorse",
+      "year": 1982,
+      "medium": "Acrylic on canvas",
+      "significance": "One of Harrison's most iconic aurora borealis compositions, widely reproduced and representative of his ability to transform natural phenomena into radiant, rhythmic colour."
+    },
+    {
+      "title": "Old Log Church Stained Glass Windows",
+      "year": 1980,
+      "medium": "Stained glass",
+      "significance": "A series of stained glass windows designed by Harrison for the Old Log Church in Whitehorse, translating his painterly style into an architectural medium and demonstrating his range as an artist."
+    }
+  ]
+}

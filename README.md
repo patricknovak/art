@@ -1,36 +1,88 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ArtIndex
 
-## Getting Started
+An open-source art auction tracking platform. Browse artist profiles, auction results, market analytics, and upcoming sales.
 
-First, run the development server:
+Currently tracking **Ted Harrison** and **Lawren Harris** with 80+ auction results across major Canadian auction houses.
+
+## Features
+
+- **Artist Profiles** — Biographies, styles, notable works, and career highlights
+- **Auction Results** — Sortable, filterable tables of past sales with hammer prices and estimates
+- **Market Analytics** — Price history charts, averages, medians, and sell-through rates
+- **Upcoming Auctions** — Calendar of announced lots with estimates
+- **Auction House Directory** — Profiles for Heffel, Waddington's, Cowley Abbott, Maynards, and more
+- **Search** — Find artists and artworks across the database
+- **Responsive Design** — Gallery-inspired UI that works on mobile, tablet, and desktop
+
+## Quick Start
 
 ```bash
+# Clone and install
+git clone https://github.com/patricknovak/art.git
+cd art
+npm install
+
+# Set up database
+cp .env.example .env
+npx prisma generate
+npx prisma db push
+npm run seed
+
+# Start development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Layer | Technology |
+|-------|-----------|
+| Framework | Next.js (App Router) |
+| Language | TypeScript |
+| Styling | Tailwind CSS + shadcn/ui |
+| Database | SQLite (dev) / PostgreSQL (prod) |
+| ORM | Prisma |
+| Charts | Recharts |
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+src/
+├── app/                    # Next.js pages and API routes
+│   ├── artists/            # Artist directory and profiles
+│   ├── auctions/           # Auction listings
+│   ├── auction-houses/     # Auction house directory
+│   ├── search/             # Global search
+│   └── about/              # About page
+├── components/
+│   ├── layout/             # Header, Footer
+│   ├── analytics/          # Price charts
+│   └── ui/                 # shadcn/ui components
+└── lib/                    # Database client, utilities
+prisma/
+├── schema.prisma           # Database schema
+├── seed.ts                 # Database seeding script
+└── seed-data/              # JSON seed data files
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Adding New Artists
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Create an artist JSON file in `prisma/seed-data/artists/`
+2. Create auction results JSON in `prisma/seed-data/auction-results/`
+3. Run `npm run seed` to reload the database
 
-## Deploy on Vercel
+See existing files for the expected JSON format.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Contributing
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Contributions are welcome! You can help by:
+
+- Adding auction data for new artists
+- Improving the UI and analytics
+- Adding new features (user accounts, watchlists, email alerts)
+- Fixing bugs and improving documentation
+
+## License
+
+MIT

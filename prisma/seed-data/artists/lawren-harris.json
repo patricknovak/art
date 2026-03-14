@@ -1,0 +1,48 @@
+{
+  "slug": "lawren-harris",
+  "name": "Lawren Harris",
+  "birthYear": 1885,
+  "deathYear": 1970,
+  "nationality": "Canadian",
+  "biography": "Lawren Stewart Harris was born on October 23, 1885, in Brantford, Ontario, into one of Canada's wealthiest families. His grandfather co-founded the Massey-Harris Company, a global agricultural equipment manufacturer, and the family fortune afforded Harris the financial independence to devote his life to art. After attending St. Andrew's College in Toronto, he traveled to Berlin in 1904, where he studied at the University of Berlin and immersed himself in European modernism, Post-Impressionism, and Jugendstil until 1908. Upon returning to Canada, he began painting the gritty urban landscapes of Toronto's Ward district and its immigrant neighborhoods, producing some of the earliest socially engaged art in the country.\n\nIn 1913, Harris helped finance the construction of the Studio Building in Toronto, which became a creative hub for a circle of like-minded landscape painters. From this community, the Group of Seven was formally established in 1920, with Harris serving as its driving intellectual and organizational force alongside A.Y. Jackson, J.E.H. MacDonald, Arthur Lismer, Frederick Varley, Frank Johnston, and Franklin Carmichael. The group sought to forge a distinctly Canadian artistic identity rooted in the country's vast wilderness, rejecting European conventions in favor of bold color, simplified forms, and direct engagement with the northern landscape. Harris organized painting expeditions to the Algoma region by boxcar beginning in 1918, and these trips produced some of the most iconic works in Canadian art history.\n\nThrough the 1920s, Harris pushed further north and west in search of increasingly elemental landscapes. His monumental paintings of the north shore of Lake Superior, with their stark, luminous depictions of dead trees, rolling clouds, and cold light, are among the most recognized images in Canadian culture. He subsequently turned to the Rocky Mountains and the Canadian Arctic, painting soaring peaks and massive icebergs with a spiritual grandeur informed by his deepening interest in theosophy and transcendentalism. These philosophical currents led Harris toward ever greater abstraction, and by the early 1930s he had abandoned representational painting entirely in favor of pure geometric compositions exploring light, form, and spiritual harmony.\n\nIn 1934, Harris left Toronto and moved to Hanover, New Hampshire, and later to Santa Fe, New Mexico, before settling permanently in Vancouver in 1940, where he became a central figure in the city's arts community and helped found the Federation of Canadian Artists. His abstract works from this later period, though less commercially celebrated during his lifetime, have gained significant critical reappraisal. Harris died on January 29, 1970, in Vancouver at the age of 84. His painting \"Mountain Forms\" (1926) sold at Heffel Fine Art Auction House in November 2016 for $11.21 million CAD, setting the record for the highest price ever paid for a Canadian artwork at auction and cementing his status as one of the country's most important and collectible artists.",
+  "styles": ["Post-Impressionism", "Abstract", "Landscape", "Modernism"],
+  "mediums": ["Oil on canvas", "Oil on board", "Graphite on paper", "Oil on paperboard"],
+  "notableWorks": [
+    {
+      "title": "Mountain Forms",
+      "year": "c. 1926",
+      "medium": "Oil on canvas",
+      "description": "A towering composition of stylized Rocky Mountain peaks rendered in flowing, rhythmic forms with a luminous palette. Sold for a record $11.21 million CAD in 2016."
+    },
+    {
+      "title": "North Shore, Lake Superior",
+      "year": "c. 1926",
+      "medium": "Oil on canvas",
+      "description": "One of Harris's most iconic Lake Superior paintings, depicting a solitary stump against rolling clouds and the vast expanse of the lake, embodying the spiritual isolation of the Canadian north."
+    },
+    {
+      "title": "Lake and Mountains",
+      "year": "1928",
+      "medium": "Oil on canvas",
+      "description": "A luminous Rocky Mountain composition featuring simplified, almost abstract mountain forms reflected in a still alpine lake, exemplifying Harris's move toward spiritual abstraction."
+    },
+    {
+      "title": "Icebergs, Davis Strait",
+      "year": "c. 1930",
+      "medium": "Oil on canvas",
+      "description": "Inspired by Harris's 1930 voyage to the eastern Arctic, this painting depicts monumental icebergs as transcendent geometric forms against a radiant sky."
+    },
+    {
+      "title": "Above Lake Superior",
+      "year": "c. 1922",
+      "medium": "Oil on canvas",
+      "description": "A stark and powerful image of bare tree trunks rising above undulating clouds on the Lake Superior shore, one of the defining works of the Group of Seven."
+    },
+    {
+      "title": "Maligne Lake, Jasper Park",
+      "year": "1924",
+      "medium": "Oil on canvas",
+      "description": "A majestic depiction of the Rocky Mountains reflected in Maligne Lake, showcasing Harris's mastery of light and his ability to convey the sublime scale of the Canadian wilderness."
+    }
+  ]
+}
